@@ -1,0 +1,51 @@
+.produtosPage {
+    border-top: 6px solid #ec4899;
+    min-height: 61vh;
+}
+
+.title {
+    color: #be185d;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    height: 200px;
+}
+
+/* PREÇO */
+.card span {
+    display: block;
+    margin: 10px 0;
+    color: #db2777;
+}
+
+/* BOTÃO */
+.card button {
+    background: #ec4899;
+    color: rgb(236, 233, 233);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.card button:hover {
+    background: #be185d;
+}

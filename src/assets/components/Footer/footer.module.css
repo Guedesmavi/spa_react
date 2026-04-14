@@ -1,0 +1,23 @@
+.footer{
+  background:#752547;
+  color:white;
+  text-align:center;
+  padding:40px;
+  width: 100%;
+  margin-top: 74px;
+margin-bottom: 0px;
+}
+
+.footer ul{
+  display:flex;
+  gap:20px;
+  justify-content: center;
+  list-style: none;
+
+}
+
+.footer a{
+  color:white;
+  text-decoration:none;
+}
+
